@@ -131,13 +131,25 @@ The analysis uses **24 months** of anonymized financial and operational data fro
 
 ---
 
+## Live Dashboard
+
+An interactive Streamlit dashboard is available to explore the results:
+
+- **Run locally:** `streamlit run dashboard.py` (after running the analysis)
+- **Deployed:** Live version is available at [https://financial-modeling-maryam.streamlit.app/](https://financial-modeling-maryam.streamlit.app/)
+
+The dashboard includes KPIs, all charts, interactive filters (year, department), and a data table.
+
+---
+
 ## Tools Used
 
-| Tool   | Use                                                                 |
-|--------|---------------------------------------------------------------------|
-| Python | Data loading, cleaning, financial modeling, visualization          |
-| SQL    | Data preparation logic (see `sql/data_prep.sql`)                   |
-| Excel  | Summary export for stakeholder review (`outputs/reports/financial_summary.xlsx`) |
+| Tool      | Use                                                                 |
+|-----------|---------------------------------------------------------------------|
+| Python    | Data loading, cleaning, financial modeling, visualization          |
+| Streamlit | Interactive web dashboard                                          |
+| SQL       | Data preparation logic (see `sql/data_prep.sql`)                   |
+| Excel     | Summary export for stakeholder review (`outputs/reports/financial_summary.xlsx`) |
 
 ---
 
@@ -147,7 +159,7 @@ The analysis uses **24 months** of anonymized financial and operational data fro
 ├── data/
 │   ├── raw/              # Source data (revenue, costs, patient metrics)
 │   ├── processed/        # Cleaned data outputs
-│   └── README.md          # Data dictionary
+│   └── README.md         # Data dictionary
 ├── sql/
 │   └── data_prep.sql     # Data cleaning & aggregation logic
 ├── notebooks/
@@ -157,6 +169,7 @@ The analysis uses **24 months** of anonymized financial and operational data fro
 ├── outputs/
 │   ├── figures/          # PNG charts
 │   └── reports/          # Excel summary
+├── dashboard.py          # Streamlit interactive dashboard
 ├── README.md
 └── requirements.txt
 ```
@@ -167,9 +180,10 @@ The analysis uses **24 months** of anonymized financial and operational data fro
 
 1. Install dependencies: `pip install -r requirements.txt`
 2. Run analysis: `python scripts/run_analysis.py`
-3. Or open `notebooks/healthcare_financial_model.ipynb` in Jupyter and run all cells
+3. Launch dashboard: `streamlit run dashboard.py`
+4. Or open `notebooks/healthcare_financial_model.ipynb` in Jupyter and run all cells
 
-The analysis reads from `data/raw/` and writes cleaned data to `data/processed/`, figures to `outputs/figures/`, and the Excel report to `outputs/reports/`.
+The analysis reads from `data/raw/` and writes cleaned data to `data/processed/`, figures to `outputs/figures/`, and the Excel report to `outputs/reports/`. The dashboard reads from `data/processed/` and `outputs/figures/`.
 
 ---
 
