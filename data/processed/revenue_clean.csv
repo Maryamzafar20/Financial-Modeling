@@ -1,0 +1,97 @@
+month,department,revenue_type,amount,patient_volume
+2022-01-01,General Medicine,consultation,165427.41,1679.0
+2022-01-01,Diagnostics,procedures,209508.21,2381.0
+2022-01-01,Surgery,diagnostics,314546.05,4211.0
+2022-01-01,Pharmacy,pharmacy,0.0,1112.0
+2022-02-01,General Medicine,consultation,174896.36,1916.0
+2022-02-01,Diagnostics,procedures,201476.89,2033.0
+2022-02-01,Surgery,diagnostics,347864.41,4554.0
+2022-02-01,Pharmacy,pharmacy,111757.69,1480.0
+2022-03-01,General Medicine,consultation,177182.27,2066.0
+2022-03-01,Diagnostics,procedures,219376.8,2786.0
+2022-03-01,Surgery,diagnostics,355330.51,4789.0
+2022-03-01,Pharmacy,pharmacy,117975.76,1456.0
+2022-04-01,General Medicine,consultation,187495.9,2004.0
+2022-04-01,Diagnostics,procedures,223260.11,2613.0
+2022-04-01,Surgery,diagnostics,369568.07,5176.0
+2022-04-01,Pharmacy,pharmacy,126899.01,0.0
+2022-05-01,General Medicine,consultation,185572.07,1884.0
+2022-05-01,Diagnostics,procedures,248165.24,2632.0
+2022-05-01,Surgery,diagnostics,369871.9,5071.0
+2022-05-01,Pharmacy,pharmacy,131723.23,1583.0
+2022-06-01,General Medicine,consultation,188922.95,2226.0
+2022-06-01,Diagnostics,procedures,228802.44,2352.0
+2022-06-01,Surgery,diagnostics,372570.7,4145.0
+2022-06-01,Pharmacy,pharmacy,128431.37,1500.0
+2022-07-01,General Medicine,consultation,195690.24,2590.0
+2022-07-01,Diagnostics,procedures,249244.12,2672.0
+2022-07-01,Surgery,diagnostics,395385.27,4082.0
+2022-07-01,Pharmacy,pharmacy,131124.88,1342.0
+2022-08-01,General Medicine,consultation,182009.53,2398.0
+2022-08-01,Diagnostics,procedures,221452.33,2776.0
+2022-08-01,Surgery,diagnostics,364987.12,4670.0
+2022-08-01,Pharmacy,pharmacy,130707.28,1619.0
+2022-09-01,General Medicine,consultation,178873.73,2073.0
+2022-09-01,Diagnostics,procedures,215493.94,2290.0
+2022-09-01,Surgery,diagnostics,340471.02,3418.0
+2022-09-01,Pharmacy,pharmacy,125239.21,1648.0
+2022-10-01,General Medicine,consultation,167212.02,1770.0
+2022-10-01,Diagnostics,procedures,219449.07,2388.0
+2022-10-01,Surgery,diagnostics,351326.75,4864.0
+2022-10-01,Pharmacy,pharmacy,115613.78,1573.0
+2022-11-01,General Medicine,consultation,177084.52,1996.0
+2022-11-01,Diagnostics,procedures,205321.36,2855.0
+2022-11-01,Surgery,diagnostics,325985.89,4087.0
+2022-11-01,Pharmacy,pharmacy,116535.55,1307.0
+2022-12-01,General Medicine,consultation,175796.51,2088.0
+2022-12-01,Diagnostics,procedures,198984.0,2177.0
+2022-12-01,Surgery,diagnostics,337666.02,3888.0
+2022-12-01,Pharmacy,pharmacy,115886.09,1366.0
+2023-01-01,General Medicine,consultation,167910.08,2027.0
+2023-01-01,Diagnostics,procedures,195040.53,2663.0
+2023-01-01,Surgery,diagnostics,310487.53,3485.0
+2023-01-01,Pharmacy,pharmacy,109612.77,1285.0
+2023-02-01,General Medicine,consultation,180202.43,2325.0
+2023-02-01,Diagnostics,procedures,209725.9,2263.0
+2023-02-01,Surgery,diagnostics,327541.39,4529.0
+2023-02-01,Pharmacy,pharmacy,113003.49,1510.0
+2023-03-01,General Medicine,consultation,188485.5,1999.0
+2023-03-01,Diagnostics,procedures,223826.62,2328.0
+2023-03-01,Surgery,diagnostics,362071.04,4789.0
+2023-03-01,Pharmacy,pharmacy,125209.55,1452.0
+2023-04-01,General Medicine,consultation,194113.01,2003.0
+2023-04-01,Diagnostics,procedures,225983.74,3082.0
+2023-04-01,Surgery,diagnostics,356221.42,4301.0
+2023-04-01,Pharmacy,pharmacy,129541.44,1351.0
+2023-05-01,General Medicine,consultation,184444.88,2161.0
+2023-05-01,Diagnostics,procedures,235165.6,3067.0
+2023-05-01,Surgery,diagnostics,362902.4,4529.0
+2023-05-01,Pharmacy,pharmacy,135068.96,1694.0
+2023-06-01,General Medicine,consultation,196712.94,2159.0
+2023-06-01,Diagnostics,procedures,236703.44,2387.0
+2023-06-01,Surgery,diagnostics,399435.31,5150.0
+2023-06-01,Pharmacy,pharmacy,130859.98,1655.0
+2023-07-01,General Medicine,consultation,190589.53,2680.0
+2023-07-01,Diagnostics,procedures,240673.29,2828.0
+2023-07-01,Surgery,diagnostics,361752.42,4616.0
+2023-07-01,Pharmacy,pharmacy,135155.09,1751.0
+2023-08-01,General Medicine,consultation,183080.17,2161.0
+2023-08-01,Diagnostics,procedures,243270.45,3148.0
+2023-08-01,Surgery,diagnostics,375449.45,4043.0
+2023-08-01,Pharmacy,pharmacy,123227.08,1341.0
+2023-09-01,General Medicine,consultation,180462.02,2028.0
+2023-09-01,Diagnostics,procedures,226504.66,2631.0
+2023-09-01,Surgery,diagnostics,341030.7,3587.0
+2023-09-01,Pharmacy,pharmacy,119734.95,1583.0
+2023-10-01,General Medicine,consultation,167832.16,1913.0
+2023-10-01,Diagnostics,procedures,218819.26,3103.0
+2023-10-01,Surgery,diagnostics,342461.64,4459.0
+2023-10-01,Pharmacy,pharmacy,118976.09,1581.0
+2023-11-01,General Medicine,consultation,174142.56,2134.0
+2023-11-01,Diagnostics,procedures,217974.35,2940.0
+2023-11-01,Surgery,diagnostics,326985.48,4454.0
+2023-11-01,Pharmacy,pharmacy,118757.98,1232.0
+2023-12-01,General Medicine,consultation,165146.53,1839.0
+2023-12-01,Diagnostics,procedures,213414.63,2462.0
+2023-12-01,Surgery,diagnostics,330059.75,4272.0
+2023-12-01,Pharmacy,pharmacy,108237.83,1116.0

@@ -1,0 +1,121 @@
+month,cost_category,department,amount
+2022-01-01,staff,General Medicine,347469.77
+2022-01-01,supplies,Surgery,186290.57
+2022-01-01,equipment,Surgery,93507.68
+2022-01-01,overhead,All,78916.49
+2022-01-01,admin,All,60378.88
+2022-02-01,staff,General Medicine,355294.58
+2022-02-01,supplies,Diagnostics,184241.35
+2022-02-01,equipment,Diagnostics,0.0
+2022-02-01,overhead,All,72533.83
+2022-02-01,admin,All,58590.14
+2022-03-01,staff,Pharmacy,323862.54
+2022-03-01,supplies,Diagnostics,185608.13
+2022-03-01,equipment,Pharmacy,92603.94
+2022-03-01,overhead,All,79460.86
+2022-03-01,admin,All,58610.54
+2022-04-01,staff,Pharmacy,332280.47
+2022-04-01,supplies,Pharmacy,189266.07
+2022-04-01,equipment,Surgery,90827.14
+2022-04-01,overhead,All,75049.75
+2022-04-01,admin,All,59511.94
+2022-05-01,staff,Surgery,329588.32
+2022-05-01,supplies,Diagnostics,180928.86
+2022-05-01,equipment,General Medicine,93281.48
+2022-05-01,overhead,All,74125.31
+2022-05-01,admin,All,61790.34
+2022-06-01,staff,General Medicine,334054.51
+2022-06-01,supplies,Pharmacy,189859.47
+2022-06-01,equipment,Pharmacy,93730.47
+2022-06-01,overhead,All,77040.7
+2022-06-01,admin,All,58969.61
+2022-07-01,staff,General Medicine,338917.59
+2022-07-01,supplies,Diagnostics,194766.01
+2022-07-01,equipment,General Medicine,93125.82
+2022-07-01,overhead,All,77081.98
+2022-07-01,admin,All,60859.24
+2022-08-01,staff,Diagnostics,341347.68
+2022-08-01,supplies,Surgery,201904.35
+2022-08-01,equipment,Pharmacy,97040.73
+2022-08-01,overhead,All,75574.93
+2022-08-01,admin,All,61019.51
+2022-09-01,staff,Pharmacy,340006.37
+2022-09-01,supplies,Diagnostics,189965.43
+2022-09-01,equipment,Diagnostics,96387.55
+2022-09-01,overhead,All,80275.72
+2022-09-01,admin,All,58927.77
+2022-10-01,staff,Surgery,343859.51
+2022-10-01,supplies,Surgery,181058.77
+2022-10-01,equipment,Diagnostics,88307.44
+2022-10-01,overhead,All,76936.3
+2022-10-01,admin,All,61286.08
+2022-11-01,staff,General Medicine,340484.75
+2022-11-01,supplies,Diagnostics,187949.88
+2022-11-01,equipment,General Medicine,94945.71
+2022-11-01,overhead,All,77597.34
+2022-11-01,admin,All,58824.52
+2022-12-01,staff,Pharmacy,340579.34
+2022-12-01,supplies,Pharmacy,189623.05
+2022-12-01,equipment,Diagnostics,88748.69
+2022-12-01,overhead,All,77643.02
+2022-12-01,admin,All,58814.34
+2023-01-01,staff,Surgery,322185.46
+2023-01-01,supplies,Surgery,189776.31
+2023-01-01,equipment,Surgery,89244.02
+2023-01-01,overhead,All,78222.57
+2023-01-01,admin,All,61724.88
+2023-02-01,staff,Diagnostics,334315.65
+2023-02-01,supplies,Diagnostics,196633.5
+2023-02-01,equipment,General Medicine,91773.46
+2023-02-01,overhead,All,76364.82
+2023-02-01,admin,All,62602.05
+2023-03-01,staff,Pharmacy,338777.28
+2023-03-01,supplies,Pharmacy,192283.82
+2023-03-01,equipment,Surgery,89523.71
+2023-03-01,overhead,All,75853.68
+2023-03-01,admin,All,57344.27
+2023-04-01,staff,Diagnostics,349722.84
+2023-04-01,supplies,General Medicine,182291.43
+2023-04-01,equipment,Surgery,88175.66
+2023-04-01,overhead,All,73777.76
+2023-04-01,admin,All,56881.3
+2023-05-01,staff,Surgery,348488.63
+2023-05-01,supplies,Pharmacy,183717.28
+2023-05-01,equipment,Diagnostics,88012.32
+2023-05-01,overhead,All,77090.82
+2023-05-01,admin,All,58872.65
+2023-06-01,staff,General Medicine,322826.19
+2023-06-01,supplies,General Medicine,189934.75
+2023-06-01,equipment,General Medicine,90971.93
+2023-06-01,overhead,All,76554.91
+2023-06-01,admin,All,60145.96
+2023-07-01,staff,Pharmacy,339309.15
+2023-07-01,supplies,Surgery,191287.87
+2023-07-01,equipment,General Medicine,93567.78
+2023-07-01,overhead,All,74811.26
+2023-07-01,admin,All,58328.25
+2023-08-01,staff,Diagnostics,329180.12
+2023-08-01,supplies,Pharmacy,190189.01
+2023-08-01,equipment,Diagnostics,85148.73
+2023-08-01,overhead,All,74494.68
+2023-08-01,admin,All,59487.52
+2023-09-01,staff,Surgery,334855.52
+2023-09-01,supplies,Diagnostics,178806.12
+2023-09-01,equipment,Diagnostics,91103.76
+2023-09-01,overhead,All,73116.75
+2023-09-01,admin,All,57021.67
+2023-10-01,staff,Pharmacy,348022.82
+2023-10-01,supplies,Pharmacy,196393.87
+2023-10-01,equipment,Pharmacy,93871.49
+2023-10-01,overhead,All,78431.7
+2023-10-01,admin,All,58935.09
+2023-11-01,staff,Pharmacy,358870.22
+2023-11-01,supplies,Surgery,194348.77
+2023-11-01,equipment,General Medicine,92976.85
+2023-11-01,overhead,All,78763.36
+2023-11-01,admin,All,63068.34
+2023-12-01,staff,Pharmacy,355845.21
+2023-12-01,supplies,Pharmacy,199318.53
+2023-12-01,equipment,Pharmacy,89867.53
+2023-12-01,overhead,All,73562.65
+2023-12-01,admin,All,58344.08
