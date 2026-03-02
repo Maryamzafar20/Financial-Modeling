@@ -66,11 +66,6 @@ dmypy.json
 # MacOS
 .DS_Store
 
-# Project data and outputs
-data/raw/
-outputs/
-outputs/*
-!outputs/.gitkeep
 
 # SQLite database files
 *.db
